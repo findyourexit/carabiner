@@ -52,4 +52,4 @@ sha2 = "0.10"
 tar = "0.4.46"
 # TOML 1.1 requires Rust 1.85; keep the Rust 1.82 MSRV.
 toml = "~1.0.7"
-walkdir = "2.5"
+walkdir = "3.1.1"
